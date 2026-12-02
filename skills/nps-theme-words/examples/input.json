@@ -1,0 +1,12 @@
+{
+  "verbatims": [
+    "Shipping was slow",
+    "Shipping took two weeks",
+    "The color was wrong",
+    "Color looked green"
+  ],
+  "themes": [
+    "shipping",
+    "color"
+  ]
+}
